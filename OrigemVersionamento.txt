@@ -1,4 +1,4 @@
 O versionamento surgiu da necessidade de controlar alterações realizadas em arquivos, documentos e projetos de software. Antes da criação dos sistemas de controle de versão, era comum que desenvolvedores salvassem diversas cópias dos mesmos arquivos para evitar a perda de informações importantes.
 A introdução ao versionamento é importante para compreender como os projetos evoluem ao longo do tempo e como as alterações podem ser controladas de maneira eficiente.
 O Git revolucionou a forma como equipes de desenvolvimento trabalham em conjunto, permitindo colaboração eficiente e controle detalhado das alterações.
-O Git foi criador em 2005 e e uma das ferrametas mais utilizadas atualmente.
+O Git foi criado em 2005 e é uma das ferramentas mais utilizadas atualmente.
