@@ -1,0 +1,1 @@
+O versionamento surgiu da necessidade de controlar alterações realizadas em arquivos, documentos e projetos de software. Antes da criação dos sistemas de controle de versão, era comum que desenvolvedores salvassem diversas cópias dos mesmos arquivos para evitar a perda de informações importantes.
